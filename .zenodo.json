@@ -1,0 +1,9 @@
+{
+  "title": "Conrad Biermann to Andreas Pauli von Liliencron, 1675: A cipher edition",
+  "version": "1.0.0",
+  "upload_type": "dataset",
+  "creators": [{"name": "Vander Galien, Craig", "affiliation": "Independent researcher", "orcid": "0009-0002-7714-2210"}],
+  "keywords": ["historical cryptography", "diplomatic correspondence", "Denmark", "Vienna", "Rigsarkivet"],
+  "license": "cc-by-4.0",
+  "description": "An edition of 26 dispatches in the Danish National Archives, S-1418, January-June 1675. Includes diplomatic witnesses, sign alignments, normalized German readings, English translations and reproducible tests of a partial cipher key. The core key and 13 revised letter or syllable values are vetted. The continuous readings remain candidates. Original edition material is CC BY 4.0, code is MIT, and the German and French statistical controls respectively retain CC BY-SA 4.0 and CC BY-NC-SA 4.0. Archive scans are linked."
+}

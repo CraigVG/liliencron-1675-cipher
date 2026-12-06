@@ -1,0 +1,83 @@
+dispatch	address	image_id	r3	r4	observation
+1675-01-12	017R.24.2	48573968	HASH	HASH	Cross-hatched form retained.
+1675-01-12	018L.4.5	48573969	HASH	HASH	Cross-hatched form retained.
+1675-01-12	018L.25.4	48573969	HASH	HASH	Cross-hatched form retained.
+1675-01-19	024L.3.7	48573975	HASH	+	One stem with two crossbars. Compare 018L.7.4 and the original training transcription.
+1675-01-26	038L.18.3	48573989	HASH	+	One stem with two crossbars. Compare 018L.7.4 and the original training transcription.
+1675-02-09	049L.9.11	48574000	HASH	HASH	Cross-hatched form retained.
+1675-02-09	049L.21.4	48574000	HASH	HASH	Cross-hatched form retained.
+1675-02-23	063R.4.1	48574014	437	437	Ink reads 437 (ko); expected noch is an editorial repair.
+1675-03-16	100R.22.9	48574051	HASH	HASH	Cross-hatched form retained.
+1675-03-16	101L.2.2	48574052	669	669"	Scan clearly shows double dots over 669 (wü in würdt)
+1675-03-16	101L.4.9	48574052	CROSSED_T	CROSSED_T	Scan shows CROSSED_T (l in solches)
+1675-03-16	101L.5.5	48574052	HASH	HASH	Cross-hatched form retained.
+1675-03-16	101L.7.1	48574052	451"	451"	Scan zoomed shows 451" (lä in lässet)
+1675-03-16	101L.9.3	48574052	HASH	HASH	Cross-hatched form retained.
+1675-03-16	101L.10.2	48574052	CROSS_LOOP	CROSS_LOOP	Scan shows CROSS_LOOP (k in Kriegspraeparatoria)
+1675-03-16	101L.13.3	48574052	HASH	INV_T	Scan shows inverted T (m in zukommen), not HASH (u)
+1675-03-16	101L.18.1	48574052	434	484	Scan clearly shows 484 (na in Nachtruck); Codex 434 inflates correction_support.tsv
+1675-03-16	101L.18.7	48574052	CROSS_LOOP	CROSS_LOOP	Scan shows CROSS_LOOP (k in Nachtruck)
+1675-03-16	101L.19.3	48574052	HASH	INV_T	Scan shows inverted T (m in als ymmer müglich), not HASH (u)
+1675-03-16	101L.20.6	48574052	HASH	INV_T	Scan shows inverted T (m in Campagne), not HASH (u)
+1675-03-16	101L.22.7	48574052	{M. Meiercrone so nunmehr in Franckreich Audientz gehabt und daselbsten von dem gantzen Hoff mit sonderbahrer Hoffligkeit tractiret worden, berichtet daß}	{H. Meiercrone so nunmehr in Franckreich Audientz gehabt und daselbsten von dem gantzen Hoff mit sonderbahrer Hoffligkeit tractiret worden, berichtet daß}	Clear script.
+1675-03-16	101R.9.4	48574052	HASH	INV_T	Upright on leftward foot; no crossing bars.
+1675-03-16	101R.13.6	48574052	HASH	INV_T	Upright on leftward foot; no crossing bars.
+1675-03-30a	117R.17.3	48574068	HASH	HASH	Cross-hatched form retained.
+1675-04-06	125R.5.1	48574076	698	698	Scan zoomed shows 698 (za in bezahlt)
+1675-04-06	125R.8.4	48574076	HASH	INV_T	Scan shows inverted T (m in vornemste), not HASH (u)
+1675-04-06	125R.9.3	48574076	304	384	Scan clearly shows 384 (ge in gemangelt), not 304 (be)
+1675-04-06	125R.10.5	48574076	HASH	INV_T	Scan shows inverted T (m in keinem Effect), not HASH (u)
+1675-04-06	126L.1.9	48574077	HASH	INV_T	Upright on leftward foot; no crossing bars.
+1675-04-06	126L.18.2	48574077	HASH	INV_T	Upright on leftward foot; no crossing bars.
+1675-04-06	126R.6.10	48574077	435	485	Read from the ink.
+1675-04-06	127L.1.6	48574078	HASH	INV_T	Upright on leftward foot; no crossing bars.
+1675-04-20	143R.8.7	48574094	HASH	HASH	Cross-hatched form retained.
+1675-04-20	144L.1.6	48574095	HASH	HASH	Cross-hatched form retained.
+1675-05-04	169R.11.5	48574120	HASH	HASH	Cross-hatched form retained.
+1675-05-04	169R.17.3	48574120	629	619	Read from the ink.
+1675-05-11	176L.12.3	48574127	{gewisse}	{grosse}	Clear script.
+1675-05-11	176L.18.3	48574127	{selbe}	{Rthlr}	Clear script.
+1675-05-11	176L.20.4	48574127	HASH	HASH	Cross-hatched form retained.
+1675-05-11	176L.21.5	48574127	{verstehen unndt}	{versprechen unndt}	Clear script.
+1675-05-22	189L.8.4	48574140	HASH	HASH	Cross-hatched form retained.
+1675-05-22	189L.23.4	48574140	HASH	HASH	Cross-hatched form retained.
+1675-06-01	211L.7.8	48574162	HASH	HASH	Cross-hatched form retained.
+1675-06-08	225L.2.4	48574176	HASH	INV_T	Scan shows inverted T (m in im [278]), not HASH (u)
+1675-06-08	225L.9.7	48574176	636	636	Scan zoomed shows 636 (to in desto)
+1675-06-08	225L.10.2	48574176	637	637	Scan zoomed shows 637 (tu in punctueller)
+1675-06-08	225R.7.5	48574176	INV_T	T	Read from the ink.
+1675-06-08	225R.7.6	48574176	395	393	Open final 3, like the preceding 3; compare the recruitment payment at 245R.
+1675-06-08	225R.20.7	48574176	INV_T	T	Read from the ink.
+1675-06-08	226L.1.1	48574177	HASH	INV_T	Upright on leftward foot; no crossing bars.
+1675-06-08	226R.2.8	48574177	HASH	HASH	Cross-hatched form retained.
+1675-06-08	226R.6.5	48574177	HASH	L	Scan shows L (t in mit guther Manier), not HASH (u)
+1675-06-08	226R.12.4	48574177	485	485	Scan zoomed shows 485 (ne in denen)
+1675-06-08	226R.16.5	48574177	HASH	INV_T	Scan shows inverted T (m in seinem König), not HASH (u)
+1675-06-11	232R.4.4	48574183	HASH	INV_T	Upright on leftward foot; no crossing bars.
+1675-06-11	232R.4.6	48574183	HASH	HASH	Cross-hatched form retained.
+1675-06-11	232R.4.8	48574183	INV_T	T	Read from the ink.
+1675-06-11	233L.9.4	48574184	HASH	INV_T	Upright on leftward foot; no crossing bars.
+1675-06-11	233L.14.4	48574184	HASH	INV_T	Upright on leftward foot; no crossing bars.
+1675-06-11	234L.1.2	48574185	HASH	HASH	Cross-hatched form retained.
+1675-06-11	234L.7.5	48574185	INV_T	T	Read from the ink.
+1675-06-11	234L.9.8	48574185	HASH	INV_T	Upright on leftward foot; no crossing bars.
+1675-06-11	234L.13.5	48574185	HASH	HASH	Cross-hatched form retained.
+1675-06-11	234L.14.7	48574185	HASH	INV_T	Upright on leftward foot; no crossing bars.
+1675-06-11	234R.17.2	48574185	HASH	HASH	Cross-hatched form retained.
+1675-06-21	243R.10.5	48574194	HASH	HASH	Cross-hatched form retained.
+1675-06-21	244L.24.4	48574195	HASH	HASH	Cross-hatched form retained.
+1675-06-21	244R.12.5	48574195	HASH	HASH	Cross-hatched form retained.
+1675-06-21	244R.18.4	48574195	HASH	HASH	Cross-hatched form retained.
+1675-06-21	244R.25.6	48574195	KGRAPH	h	Same crossed ascender and h-shaped base.
+1675-06-24	254L.3.7	48574205	666	666	Scan shows 666 (we in gemeinen Wesen)
+1675-06-24	254R.6.9	48574205	818	818	Scan zoomed shows closed 8 (818)
+1675-06-24	254R.11.1	48574205	712	702	Scan clearly shows 702 (zu in zu geben); Codex 712 created phantom noun in translation and after-freeze.tsv
+1675-06-24	254R.13.7	48574205	673	673	Scan zoomed shows 673
+1675-06-24	254R.17.4	48574205	669"	669"	Scan zoomed shows double dots over 669 (wü in würdt)
+1675-06-24	254R.21.1	48574205	682	682	Scan zoomed shows 682 (xe in execution)
+1675-06-24	254R.21.4	48574205	KGRAPH	h	Same crossed-h glyph labeled h in 02-09/05-04/06-08 and KGRAPH in 06-24 (not counted as error)
+1675-06-24	254R.22.6	48574205	307	307	Scan zoomed shows 307 (bu in Oldenburgischen)
+1675-06-24	254R.24.1	48574205	KGRAPH	h	Same crossed-h glyph labeled h elsewhere and KGRAPH here (not counted as error)
+1675-06-24	254R.26.3	48574205	L	L	Scan shows L (distinct from adjacent INV_T)
+1675-06-24	254R.27.3	48574205	HASH	HASH	Cross-hatched form retained.
+1675-06-24	254R.27.4	48574205	CROSS_LOOP	CROSS_LOOP	Scan shows CROSS_LOOP (k in würcklich)

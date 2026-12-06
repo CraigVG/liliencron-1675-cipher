@@ -1,0 +1,8 @@
+# Language controls
+
+Each gzip file contains 449,503 lowercase ASCII letters. Spaces and punctuation were removed after Unicode case folding and NFKD decomposition. The inputs reproduce the fixed-length corpora in the registered test. Each SHA-256 below covers the uncompressed normalized bytes.
+
+- **German (de.txt.gz).** Hans Jacob Christoffel von Grimmelshausen, *Der abentheurliche Simplicissimus Teutsch* (1669), electronic text of the Deutsches Textarchiv, Berlin-Brandenburgische Akademie der Wissenschaften. This normalized excerpt is distributed under the source's CC BY-SA 4.0 licence. SHA-256 `74fc4a9a1b960e4e98032d2bfcaad371643b6f6473d2272d1ec019f09ade0168`. [DTA edition and rights](https://www.deutschestextarchiv.de/book/show/grimmelshausen_simplicissimus_1669) and [licence](https://creativecommons.org/licenses/by-sa/4.0/)
+- **French (fr.txt.gz).** Moliere, eight plays from Paul Fievre's *Theatre Classique*, in the French Drama Corpus (FreDraCor), edited by Carsten Milling, Frank Fischer and Mathias Goebel. The extracted speeches were normalized and truncated. This derivative retains the source's CC BY-NC-SA 4.0 licence. SHA-256 `ad53afab5d1f4247b0d1d99569142a9dae2bff5637b045677cda83be1d3a6664`. [Pinned source, credits and terms](https://github.com/dracor-org/fredracor/tree/b7900acea0a6474d972a8e49445ed2a9f10b6911) and [licence](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+To reconstruct both excerpts from their source texts, run `python3 code/fetch_corpora.py OUTPUT_DIRECTORY` from the edition root. The script names the eight plays in extraction order and verifies the German source and both normalized digests. Only this optional reconstruction needs a network connection.

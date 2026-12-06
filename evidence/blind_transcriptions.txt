@@ -1,0 +1,108 @@
+# Independent blind transcription from native Rigsarkivet strips (data/038/r3/)
+# Transcribed strictly from visual ink strokes before reading Codex edition witnesses.
+# Format mirrors edition witness conventions: @SIDE headers, {clear} text in braces.
+
+@101L
+16 605 26 699 G_CURS 32 384 451 31 619
+26 669" THETA GAMMA 32 620 CURL_E PI {es län-}
+{ger je mehr} 22 DELTA 649 THETA 366 31 622
+DELTA M 702 31 634 CROSSED_T 452 DELTA {machen}
+620 18 338 26 620 CURL_E PI 621 CROSS_LOOP
+CURL_E 399 31 18 HASH 31 619 THETA Q_CURS 32
+14 DELTA 384 452 384 26 619 G_CURS DELTA
+455" 31 619 FF {und} 702 M 452 22
+16 PI 485 V 31 32 242 339 31
+619 26 HASH 26 M 451 33 V 453 CURL_E
+399 T 604 18 20 Q_CURS ML 602 18
+514 602 636 604 14 304 434 DELTA
+GAMMA FF LAMBDA 606 399 702 367 CROSSED_T 339
+702 437 INV_T 467 26 {und} 339 DELTA
+PSI CROSSED_T 453 22 18 THETA 634 DELTA 18 G_CURS
+DELTA {oder} 14 26 339 THETA 26 651 THETA
+32 399 22 24 PSI V 702 416 384
+26 {und} 468 32 {den allermeisten}
+484 CURL_E PI 32 606 16 T 14 CROSSED_T
+31 G_CURS INV_T 467 THETA 470" M 453 CURL_E
+PI 340 18 619 320 INV_T 514 M 485
+667 339 THETA 340 18 619 CROSSED_T 304
+702 PSI 385 III 603 DELTA {H. Meiercrone so nunmehr in Franckreich audientz gehabt und daselbsten von dem gantzen Hoff mit sonderbahrer Höffligkeit tractiret worden, berichtet daß}
+
+@254R
+628 453 CURL_E 399 Q_CURS 323 CARET 518
+31 514 DELTA 656 26 702 604 16
+PI 634 DELTA 702 339 Q_CURS 619 DELTA
+366 322 453 635 III CARET 33 26
+M 619 PI 30 650 III CROSSED_T 399 CROSSED_T
+19 367 DELTA 669 30 339 665 26 318
+73 339 27 619 CROSSED_T 304 DELTA 14 26
+340 18 370" THETA 31 635 26 652 DELTA
+27 31 FF LAMBDA 604 III 31 451 26 GAMMA
+657 339 603 DELTA Q_CURS 633" DELTA 339
+702 384 304 26 620 CURL_E PI 384
+366 CROSSED_T 452 DELTA 451 31 629 26
+668 24 634 26 {maßen} 40 671?
+649 30 620 CURL_E 399 30 32 618 22
+DELTA 17 343 339 THETA 370" 30 Q_CURS 635
+DELTA 627 18 31 383 THETA 491 702 422
+619 22 DELTA 669 30 GAMMA 32 {Es möchten}
+40 E 304 466" 31 620 M 384 CARET
+485 619 399 26 343 339 605 619
+CROSSED_T 304 DELTA {nunmehr} 340 18 III
+662 324 635 h DELTA 339 THETA G_CURS DELTA
+339 27 CROSSED_T 339 DELTA 304 30 385
+Q_CURS CURL_E 399 26 622 CURL_E 321 31 620
+h DELTA Q_CURS 618 16 399 PSI V 384
+31 ML 605 CURL_E 399 485 THETA 619 DELTA
+634 26 INV_T INV_T 514 26 339 INV_T 73
+669 THETA HASH T 453 CURL_E PI PSI 33 LAMBDA
+
+@225L
+{An H. Liliencron den 8. Junÿ 1675. HochEdelgebohrner Gestrenger insonders Hochgeehrter Herr EtatsRath und Envoyé extraordre. Welcher gestalt Ihr Königl. Maytt. dasjenige so} 339 605 468 486 31
+32 604 22 INV_T 278 468 32 339 DELTA
+14 CROSSED_T 453 P E CARET 634 26 649
+30 PSI V 603 339 32 620 16 PI
+{allergnädigst} 384 366 CROSSED_T 452 Y 451
+31 619 DELTA {würd mein Hochgeehrter Herr EtatsRath auß meinem vorigen bereits ersehen haben. Wann selbige Ihr Königl. Maytt. besorget daß bereits der}
+16 PI 605 DELTA Q_CURS 514
+486 III 26 657 339 THETA 188 339
+485 26 31 635 518 453 18 30 634
+DELTA 325 III DELTA 339 Q_CURS 656 516 DELTA
+16 634 E CROSSED_T 452 THETA 669 THETA 339
+484 CURL_E 384 452 304 32 619
+22 DELTA PSI 24 31 22 21 485 26
+491 33 DELTA 304 434 26 GAMMA 32 22
+
+@226R
+DELTA 634 THETA {allerhandt glimpflichen prätexten}
+PSI 33 LAMBDA 384 398 CROSSED_T 634 Y 621 398
+32 18 30 341 16 PI 14 HASH 19 III 22
+485 320 FF 399 386 604 Q_CURS CURL_E 399 14
+DELTA 32 668 30 32 339 30 384 31 633
+24 32 384 32 606 Y 384 DELTA 224
+{mann} 468 32 387 L 399 30 466
+486 III 30 22 PI 467 295 619 CROSSED_T 304
+451" DELTA 384 THETA {nicht} 14 V 31 16 PI
+451 384 DELTA 440 {welche denn dahin außgefallen daß zwar} 40 22 DELTA 340
+18 619 DELTA 399 CROSSED_T 602 32 PI 667 CROSSED_T
+453 M 634 DELTA {jedoch mit dem außdrücklichen anhang daß} 339 30 619
+CROSSED_T 304 339 465 DELTA 468 32 339 DELTA
+297 398 304 DELTA 140 32 602 16 633
+634 26 657 339 30 III 26 {würcklicher}
+ML 602 III 31 635 30 33 26 M {nicht keinerley weise präjudiciren solte, alß denen Ihr Königl. Maytt. in allem zu inhäriren undt würcklich nachzukommen gäntzlich entschlossen weren, womit denn der Ambassadeur auch friedlich zu seyn sich erklähret so gar daß er gesaget wann} PSI 33 16 PI
+40 619 22 485 INV_T 437" 486 M {gleich}
+PSI 33 LAMBDA 295 470" 32 699 M 604 19
+367 Y {wie dessen formalia lauteten,}
+
+@125R
+{HochEdelgebohrner gestrenger insonders Hochgeehrter Herr Landdroßt und Envoyé extraordre. Waß mein Hochgeehrter Herr Envoyé extraordre. in seiner Relation vom 31/21 verwichenen Monaths wegen der Ihr Königl. Maytt. in Hollandt anwesenden Ministris insinuirten requisition befindet sich zwar in der That also, wie derselbe auß meinen vorigen bereits wirdt vernommen haben. Es ist aber bey solcher insinuation eine geraume Zeit gelassen worden ohne daß} 340 18 PSI CROSSED_T 453 G_CURS III THETA 634 {von}
+339 485 DELTA 338 THETA 702 18 30 369
+THETA 339 30 634 DELTA 622 V 620 340 18
+26 338 31 384 604 DELTA 31 634 304
+696 PI CROSSED_T 32 {dahero auch} 621 CROSSED_T CURL_E
+399 22 DELTA 625 488 PSI 635 27 DELTA
+{weiln} 339 THETA 619 CROSSED_T 304 DELTA 338 31
+651 THETA 485 INV_T 31 634 603 531 620
+637 25 384 466 DELTA 384 24 32 651
+26 435 22 485 INV_T III LAMBDA 367 CURL_E 32
+619 22 DELTA 437" DELTA 485 26 {Seit deme nun ist zwar} 651 DELTA 339 THETA
+16 PI 605 DELTA 31 514 486 18 26 {wie auch der} ML 605 650 DELTA 32 T 244
