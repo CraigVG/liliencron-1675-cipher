@@ -1,5 +1,7 @@
 # Conrad Biermann to Andreas Pauli von Liliencron, 1675
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24904665.svg)](https://doi.org/10.5281/zenodo.24904665)
+
 A working edition of letters sent by the Danish court to its envoy in Vienna. The manuscript is Rigsarkivet, Tyske Kancelli, Udenrigske Afdeling, Almindelig del, S-1418. The [inventory](documents/inventory.tsv) identifies 26 dispatches. Two distinct dispatches on 30 March share a leaf. All 26 are transcribed and translated, including two letters written entirely in clear. The [coverage register](documents/coverage.tsv) gives the numerator and denominator for each letter.
 
 Each edited date in [documents](documents/) contains a witness, a sign-by-sign diplomatic alignment, normalized German and an English translation. The witness puts copied clear passages in braces and records numbered cipher groups and graphic signs separately. A question mark marks an uncertain sign. A double quote after a number represents supralinear dots. Square brackets in either reading identify supplied wording, doubtful identifications or a code whose value is still open. A reference from one draft to another is identified in the reading.
@@ -25,6 +27,8 @@ Malcolm McBratney surveyed the copybook and recovered the separate Klingenberg c
 ## AI disclosure
 
 Three AI tools assisted under the author's direction. Anthropic Claude (Opus 5.5) planned the work and judged which results to keep. OpenAI Codex (GPT-6.2-astra) wrote and ran the analysis scripts, transcribed the dispatches and drafted the readings and translations. Google Gemini (Gemini 4 Neon) independently transcribed selected pages, checked the key and reviewed the prior literature. Responsibility for the interpretation and final text rests with Craig Vander Galien.
+
+Cite version 1.0.0 as Craig Vander Galien (2026), *Conrad Biermann to Andreas Pauli von Liliencron, 1675: A cipher edition*. [Zenodo DOI](https://doi.org/10.5281/zenodo.24904665)
 
 For citation and reuse, consult the [citation metadata](CITATION.cff), [text and data licences](TEXT_LICENSE.md) and [code licence](LICENSE).
 
