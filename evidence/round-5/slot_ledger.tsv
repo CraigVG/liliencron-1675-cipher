@@ -1,0 +1,476 @@
+dispatch	address	before	after	base_value	base_grade	base_strict	frozen_strict	value	word_grade	application	review_id	strict
+1675-01-05	009R.3.1	104	104	[104]	probable	0	0	Johann Friedrich von Hannover	probable	reviewed value		0
+1675-01-05	009R.3.3	3	3	[3]	unresolved	0	0	[3]	unresolved	rejected proposal		0
+1675-01-05	009R.5.1	249	249	[249]	probable	0	0	Schweden	sure	reviewed value		0
+1675-01-05	009R.7.9	104	104	[104]	probable	0	0	Johann Friedrich von Hannover	probable	reviewed value		0
+1675-01-05	009R.16.12	638	638	[638]	probable	0	0	ti	probable	local exception		0
+1675-01-05	009R.19.6	707	707	[707]	probable	0	0	zu	probable	local exception		0
+1675-01-05	009R.19.8	DELTA	PI	n	sure	1	1	h	sure		D005	1
+1675-01-05	009R.20.10	86	86	[86]	unresolved	0	0	[86]	unresolved	rejected proposal		0
+1675-01-05	010L.13.9	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-01-05	010L.19.7	81	81	[81]	unresolved	0	0	[81]	unresolved			0
+1675-01-05	010L.20.5	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-01-05	010R.1.6	109	109	[109]	probable	0	0	Gottorf	probable	reviewed value		0
+1675-01-05	010R.2.7	E	E	[E]	probable	0	0	c	probable	local exception		0
+1675-01-05	010R.4.3	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-01-05	010R.9.1	529	529	[529]	unresolved	0	0	qua	probable	reviewed value		0
+1675-01-05	010R.17.4	73	73	[73]	probable	0	0	Kaiser (Leopold I.)	probable	reviewed value		0
+1675-01-12	017L.3.1	94	94	[94]	probable	0	0	Kurfürst von Brandenburg	probable	reviewed value		0
+1675-01-12	017L.4.6	Y	Y	[Y]	probable	0	0	e	probable	local exception		0
+1675-01-12	017R.4.5	242	242	[242]	probable	0	0	Frankreich	sure	reviewed value		0
+1675-01-12	017R.4.7	249	249	[249]	probable	0	0	Schweden	sure	reviewed value		0
+1675-01-12	017R.8.4	249	249	[249]	probable	0	0	Schweden	sure	reviewed value		0
+1675-01-12	017R.11.12	60?	60?	[60?]	unresolved	0	0	[60?]	unresolved	rejected proposal		0
+1675-01-12	017R.16.1	63	63	[63]	unresolved	0	0	[63]	unresolved	rejected proposal		0
+1675-01-12	017R.16.6	398?	398	[398?]	unresolved	0	1	ha	sure		D018	1
+1675-01-12	017R.19.7	388	388	[388]	unresolved	0	0	[388]	unresolved	rejected proposal		0
+1675-01-12	017R.26.3	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-01-12	018L.7.4	+	+	[+]	unresolved	0	0	w	sure	reviewed value		1
+1675-01-12	018L.8.1	249	249	[249]	probable	0	0	schwed	sure	reviewed value		0
+1675-01-12	018L.13.5	73	73	[73]	probable	0	0	Kaiser (Leopold I.)	probable	reviewed value		0
+1675-01-12	018L.14.2	94	94	[94]	probable	0	0	Kurfürst von Brandenburg	probable	reviewed value		0
+1675-01-12	018L.14.5	249	249	[249]	probable	0	0	Schweden	sure	reviewed value		0
+1675-01-12	018L.17.2	353	353	[353]	unresolved	0	0	[353]	unresolved	rejected proposal		0
+1675-01-12	018L.20.5	73	73	[73]	probable	0	0	Kaiser (Leopold I.)	probable	reviewed value		0
+1675-01-12	018L.21.2	188	188	[188]	probable	0	0	Generalstaaten	probable	reviewed value		0
+1675-01-12	018R.1.4	539	539	[539]	unresolved	0	0	[539]	unresolved	rejected proposal		0
+1675-01-12	018R.1.6	249	249	[249]	probable	0	0	Schweden	sure	reviewed value		0
+1675-01-19	024L.1.2	404	404	[404]	unresolved	0	0	[404]	unresolved			0
+1675-01-19	024L.1.3	346	346	[346]	unresolved	0	0	[346]	unresolved			0
+1675-01-19	024L.1.4	153	153	[153]	unresolved	0	0	[153]	unresolved			0
+1675-01-19	024L.1.5	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-01-19	024L.2.3	629	629	[629]	probable	0	0	[629]	unresolved	rejected proposal		0
+1675-01-19	024L.3.7	+	+	[+]	unresolved	0	0	w	sure	reviewed value		1
+1675-01-19	024L.4.2	"27"""	"27"""	"[27""]"	unresolved	0	0	ö	sure	reviewed value		1
+1675-01-19	024L.5.4	249	249	[249]	probable	0	0	Schweden	sure	reviewed value		0
+1675-01-19	024L.6.10	600	600	[600]	probable	0	0	ra	sure	reviewed value		1
+1675-01-19	024L.12.8	3	3	[3]	unresolved	0	0	[3]	unresolved	rejected proposal		0
+1675-01-19	024L.14.3	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-01-19	024L.27.10	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-01-19	024R.5.10	218	218	[218]	unresolved	0	0	[218]	unresolved	no new word credit		0
+1675-01-19	025L.4.2	104	104	[104]	probable	0	0	Johann Friedrich von Hannover	probable	reviewed value		0
+1675-01-19	025L.5.6	242	242	[242]	probable	0	0	Frankreich	sure	reviewed value		0
+1675-01-19	025R.8.9	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-01-19	025R.10.8	601	601	[601]	unresolved	0	0	re	sure	reviewed value		1
+1675-01-26	037R.1.2	68	68	[68]	unresolved	0	0	[68]	unresolved			0
+1675-01-26	037R.1.3	88	88	[88]	unresolved	0	0	[88]	unresolved			0
+1675-01-26	037R.1.4	154	154	[154]	unresolved	0	0	[154]	unresolved			0
+1675-01-26	037R.2.1	73	73	[73]	probable	0	0	Kaiser (Leopold I.)	probable	reviewed value		0
+1675-01-26	037R.3.5	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-01-26	037R.4.4	146?	146?	[146?]	unresolved	0	0	[146?]	unresolved	no new word credit		0
+1675-01-26	037R.6.3	603?	603?	[603?]	unresolved	0	0	[603?]	unresolved	rejected proposal		0
+1675-01-26	037R.7.7	532	532	[532]	unresolved	0	0	quo	probable	reviewed value		0
+1675-01-26	037R.15.4	244	244	[244]	probable	0	0	Holland	sure	reviewed value		0
+1675-01-26	037R.18.9	94	94	[94]	probable	0	0	Kurfürst von Brandenburg	probable	reviewed value		0
+1675-01-26	038L.9.1	123	123	[123]	unresolved	0	0	[123]	unresolved			0
+1675-01-26	038L.9.2	314	314	[314]	unresolved	0	0	[314]	unresolved			0
+1675-01-26	038L.9.3	91	91	[91]	unresolved	0	0	[91]	unresolved			0
+1675-01-26	038L.9.4	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-01-26	038L.17.5	"27"""	"27"""	"[27""]"	unresolved	0	0	ö	sure	reviewed value		1
+1675-01-26	038L.18.3	+	+	[+]	unresolved	0	0	w	sure	reviewed value		1
+1675-01-26	038L.18.8	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-01-26	038L.20.1	"366"""	"306"""	fä	sure	1	0	"[306""]"	unresolved		D032	0
+1675-01-26	038R.7.6	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-01-26	038R.9.2	73	73	[73]	probable	0	0	Kaiser (Leopold I.)	probable	reviewed value		0
+1675-01-26	038R.12.4	348?	348	[348?]	unresolved	0	0	ge	probable	reviewed value	D033	0
+1675-01-26	039L.4.8	h	h	[h]	probable	0	0	o	sure	reviewed value		1
+1675-02-09	048R.9.4	9	9	[9]	unresolved	0	0	[9]	unresolved	rejected proposal		0
+1675-02-09	048R.9.5	12	12	[12]	unresolved	0	0	[12]	unresolved			0
+1675-02-09	048R.9.6	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-02-09	048R.11.1	94	94	[94]	probable	0	0	Kurfürst von Brandenburg	probable	reviewed value		0
+1675-02-09	049L.2.1	h	h	[h]	probable	0	0	o	sure	reviewed value		1
+1675-02-09	049L.8.3	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-02-09	049L.15.4	26?	26?	[26?]	unresolved	0	0	[26?]	unresolved	rejected proposal		0
+1675-02-09	049L.19.10	242	242	[242]	probable	0	0	Frankreich	sure	reviewed value		0
+1675-02-09	049L.20.2	249	249	[249]	probable	0	0	Schweden	sure	reviewed value		0
+1675-02-09	049L.24.8	Y	Y	[Y]	probable	0	0	e	probable	local exception		0
+1675-02-09	049R.3.3	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-02-09	049R.6.5	h	h	[h]	probable	0	0	o	sure	reviewed value		1
+1675-02-09	049R.11.9	104	104	[104]	probable	0	0	Johann Friedrich von Hannover	probable	reviewed value		0
+1675-02-09	049R.15.3	249	249	[249]	probable	0	0	Schweden	sure	reviewed value		0
+1675-02-09	049R.15.7	231	231	[231]	unresolved	0	0	[231]	unresolved			0
+1675-02-09	049R.19.5	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-02-09	049R.26.3	M?	M?	[M?]	unresolved	0	0	g	probable	reviewed value		0
+1675-02-09	050L.4.4	692	692	[692]	probable	0	0	y	sure	reviewed value		1
+1675-02-16	060L.4.3	104	104	[104]	probable	0	0	Johann Friedrich von Hannover	probable	reviewed value		0
+1675-02-23	063R.7.2	9	9	[9]	unresolved	0	0	[9]	unresolved	rejected proposal		0
+1675-02-23	063R.8.4	605	635	ro	sure	1	1	ti	sure		D048	1
+1675-02-23	064L.1.5	"487"""	"487"""	"[487""]"	probable	0	0	nö	sure	reviewed value		1
+1675-02-23	065L.1.2	96	96	[96]	probable	0	0	Karl Ludwig von der Pfalz	probable	reviewed value		0
+1675-03-02	080R.2.5	59	59	[59]	unresolved	0	0	[59]	unresolved	no new word credit		0
+1675-03-02	080R.5.3	708	708	[708]	unresolved	0	0	[708]	unresolved	rejected proposal		0
+1675-03-02	081L.3.2	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-03-02	081L.5.11	"387"""	"387"""	"[387""]"	probable	0	0	gü	sure	reviewed value		1
+1675-03-02	081L.6.10	"387"""	"387"""	"[387""]"	probable	0	0	gü	sure	reviewed value		1
+1675-03-02	081L.8.2	629	629	[629]	probable	0	0	[629]	unresolved	rejected proposal		0
+1675-03-02	081L.9.5	629	629	[629]	probable	0	0	[629]	unresolved	rejected proposal		0
+1675-03-09	086R.7.3	244	244	[244]	probable	0	0	Holland	sure	reviewed value		0
+1675-03-09	087L.1.3	249	249	[249]	probable	0	0	Schweden	sure	reviewed value		0
+1675-03-16	100L.2.1	QLOOP	QLOOP	[QLOOP]	unresolved	0	0	t	probable	reviewed value		0
+1675-03-16	100R.3.1	339?	339?	[339?]	unresolved	0	0	de	probable	reviewed value		0
+1675-03-16	100R.3.3	188	188	[188]	probable	0	0	Generalstaaten	probable	reviewed value		0
+1675-03-16	100R.4.5	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-03-16	100R.10.2	465	485	[465]	unresolved	0	1	ne	sure		D063	1
+1675-03-16	100R.22.7	249	249	[249]	probable	0	0	Schweden	sure	reviewed value		0
+1675-03-16	101L.8.7	242	242	[242]	probable	0	0	Frankreich	sure	reviewed value		0
+1675-03-16	101R.1.1	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-03-16	101R.2.2	"396"""	"396"""	"[396""]"	unresolved	0	0	"[396""]"	unresolved	rejected proposal		0
+1675-03-16	101R.3.3	242	242	[242]	probable	0	0	Frankreich	sure	reviewed value		0
+1675-03-16	101R.5.2	343	343	[343]	probable	0	0	co	probable	local exception		0
+1675-03-16	101R.9.2	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-03-16	101R.13.7	73	73	[73]	probable	0	0	Kaiser (Leopold I.)	probable	reviewed value		0
+1675-03-16	101R.18.5	"570"""	"570"""	"[570""]"	unresolved	0	0	"[570""]"	unresolved			0
+1675-03-16	102L.5.3	249	249	[249]	probable	0	0	Schweden	sure	reviewed value		0
+1675-03-16	102L.7.8	530	530	[530]	probable	0	0	que	sure	reviewed value		1
+1675-03-16	102L.8.5	499	499	[499]	unresolved	0	0	li	probable	reviewed value		0
+1675-03-16	102L.10.4	433	433	[433]	unresolved	0	0	go	probable	reviewed value		0
+1675-03-16	102L.11.8	"701"""	"701"""	"[701""]"	unresolved	0	0	zö	probable	reviewed value		0
+1675-03-30a	117L.4.6	246	246	[246]	probable	0	0	[246]	probable	no new word credit		0
+1675-03-30a	117L.8.10	69	69	[69]	unresolved	0	0	[69]	unresolved			0
+1675-03-30a	117L.9.4	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-03-30a	117R.8.3	584	584	[584]	unresolved	0	0	[584]	unresolved	rejected proposal		0
+1675-03-30a	117R.22.1	629	629	[629]	probable	0	0	[629]	unresolved	rejected proposal		0
+1675-03-30a	117R.29.5	Y	Y	[Y]	probable	0	0	n	sure	reviewed value		1
+1675-03-30a	117R.29.9	Y	Y	[Y]	probable	0	0	n	sure	reviewed value		1
+1675-03-30a	118L.1.3	160	160	[160]	probable	0	0	[160]	probable	no new word credit		0
+1675-03-30a	118L.2.6	249	249	[249]	probable	0	0	Schweden	sure	reviewed value		0
+1675-03-30a	118L.5.8	249	249	[249]	probable	0	0	Schweden	sure	reviewed value		0
+1675-03-30a	118L.12.2	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-03-30a	118L.13.5	73	73	[73]	probable	0	0	Kaiser (Leopold I.)	probable	reviewed value		0
+1675-03-30a	118R.3.3	55	55	[55]	unresolved	0	0	[55]	unresolved	no new word credit		0
+1675-03-30a	118R.4.5	81	81	[81]	unresolved	0	0	[81]	unresolved			0
+1675-03-30a	118R.8.8	140	140	[140]	unresolved	0	0	[140]	unresolved	outside supported scope		0
+1675-03-30a	118R.18.3	249	249	[249]	probable	0	0	Schweden	sure	reviewed value		0
+1675-03-30a	118R.24.7	94	94	[94]	probable	0	0	Kurfürst von Brandenburg	probable	reviewed value		0
+1675-03-30a	118R.27.1	692	692	[692]	probable	0	0	y	sure	reviewed value		1
+1675-03-30a	119L.2.1	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-03-30a	119L.15.1	249	249	[249]	probable	0	0	Schweden	sure	reviewed value		0
+1675-03-30a	119R.1.7	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-03-30a	119R.5.7	601	601	[601]	unresolved	0	0	re	sure	reviewed value		1
+1675-04-06	125R.6.4	625	625	[625]	probable	0	0	si	probable	reviewed value		0
+1675-04-06	125R.12.17	244	244	[244]	probable	0	0	Holland	sure	reviewed value		0
+1675-04-06	126L.9.2	188	188	[188]	probable	0	0	Generalstaaten	probable	reviewed value		0
+1675-04-06	126L.13.1	249	249	[249]	probable	0	0	Schweden	sure	reviewed value		0
+1675-04-06	126L.22.3	249	249	[249]	probable	0	0	Schweden	sure	reviewed value		0
+1675-04-06	126R.6.5	249	249	[249]	probable	0	0	Schweden	sure	reviewed value		0
+1675-04-06	126R.11.7	486?	486	[486?]	unresolved	0	1	ni	sure		D086	1
+1675-04-06	126R.14.2	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-04-06	126R.23.3	249	249	[249]	probable	0	0	Schweden	sure	reviewed value		0
+1675-04-06	126R.25.5	"487"""	"487"""	"[487""]"	probable	0	0	nö	sure	reviewed value		1
+1675-04-06	126R.26.8	188	188	[188]	probable	0	0	Generalstaaten	probable	reviewed value		0
+1675-04-13	132R.7.1	249	249	[249]	probable	0	0	Schweden	sure	reviewed value		0
+1675-04-13	132R.15.5	V?	V	[V?]	unresolved	0	1	b	sure		D089	1
+1675-04-13	132R.20.5	249	249	[249]	probable	0	0	Schweden	sure	reviewed value		0
+1675-04-20	143L.5.7	244	244	[244]	probable	0	0	Holland	sure	reviewed value		0
+1675-04-20	143L.7.2	516	516	[516]	unresolved	0	0	pi	probable	reviewed value		0
+1675-04-20	143L.9.3	321	321	[321]	probable	0	0	ce	sure	reviewed value		1
+1675-04-20	143L.10.5	188	188	[188]	probable	0	0	Generalstaaten	probable	reviewed value		0
+1675-04-20	143L.11.10	692	692	[692]	probable	0	0	y	sure	reviewed value		1
+1675-04-20	143L.13.7	249	249	[249]	probable	0	0	Schweden	sure	reviewed value		0
+1675-04-20	143R.3.1	249	249	[249]	probable	0	0	Schweden	sure	reviewed value		0
+1675-04-20	143R.4.8	DIAMOND	DIAMOND	[DIAMOND]	unresolved	0	0	[DIAMOND]	unresolved	no new word credit		0
+1675-04-20	143R.11.3	278	278	[278]	probable	0	0	Haag	sure	reviewed value		0
+1675-04-20	143R.15.2	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-04-20	143R.19.1	278	278	[278]	probable	0	0	Haag	sure	reviewed value		0
+1675-04-20	143R.22.8	188	188	[188]	probable	0	0	Generalstaaten	probable	reviewed value		0
+1675-04-20	144L.1.4	692	692	[692]	probable	0	0	y	sure	reviewed value		1
+1675-04-20	144L.3.3	188	188	[188]	probable	0	0	Generalstaaten	probable	reviewed value		0
+1675-04-27	156R.4.6	278	278	[278]	probable	0	0	Haag	sure	reviewed value		0
+1675-04-27	156R.6.2	188	188	[188]	probable	0	0	Generalstaaten	probable	reviewed value		0
+1675-04-27	156R.8.1	532	532	[532]	unresolved	0	0	me	probable	local exception		0
+1675-04-27	157L.1.1	249	249	[249]	probable	0	0	Schweden	sure	reviewed value		0
+1675-04-27	157L.8.1	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-04-27	157L.11.3	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-04-27	157L.17.7	HASH?	HASH?	[HASH?]	unresolved	0	0	[HASH?]	unresolved	rejected proposal		0
+1675-04-27	157L.18.5	629	629	[629]	probable	0	0	[629]	unresolved	rejected proposal		0
+1675-05-04	169R.3.9	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-05-04	169R.4.7	Y	Y	[Y]	probable	0	0	n	sure	reviewed value		1
+1675-05-04	169R.5.6	302	302	[302]	unresolved	0	0	[302]	unresolved	rejected proposal		0
+1675-05-04	169R.6.1	Y	Y	[Y]	probable	0	0	n	sure	reviewed value		1
+1675-05-04	169R.7.5	Y	Y	[Y]	probable	0	0	n	sure	reviewed value		1
+1675-05-04	169R.8.7	Y	Y	[Y]	probable	0	0	n	sure	reviewed value		1
+1675-05-04	169R.9.6	Y	Y	[Y]	probable	0	0	n	sure	reviewed value		1
+1675-05-04	169R.11.1	414	414	[414]	unresolved	0	0	zu	sure	reviewed value		1
+1675-05-04	169R.11.2	414	414	[414]	unresolved	0	0	zu	sure	reviewed value		1
+1675-05-04	169R.11.9	Y	Y	[Y]	probable	0	0	n	sure	reviewed value		1
+1675-05-04	169R.12.2	675	675	[675]	probable	0	0	wider	sure	reviewed value		0
+1675-05-04	169R.12.3	249	249	[249]	probable	0	0	Schweden	sure	reviewed value		0
+1675-05-04	169R.13.4	h	h	[h]	probable	0	0	o	sure	reviewed value		1
+1675-05-04	169R.15.2	38	38	[38]	unresolved	0	0	ge	probable	reviewed value		0
+1675-05-04	169R.15.7	62	62	[62]	unresolved	0	0	[62]	unresolved	rejected proposal		0
+1675-05-04	169R.18.6	244	244	[244]	probable	0	0	Holland	sure	reviewed value		0
+1675-05-11	175R.2.7	3	3	[3]	unresolved	0	0	[3]	unresolved	rejected proposal		0
+1675-05-11	176L.2.3	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-05-11	176L.6.3	297	297	[297]	probable	0	0	Alliierte(n)	probable	reviewed value		0
+1675-05-11	176L.7.5	Y	Y	[Y]	probable	0	0	n	sure	reviewed value		1
+1675-05-11	176L.8.2	Y	Y	[Y]	probable	0	0	n	sure	reviewed value		1
+1675-05-11	176L.8.8	78	78	[78]	unresolved	0	0	ge	probable	reviewed value		0
+1675-05-11	176L.8.9	Y	Y	[Y]	probable	0	0	n	sure	reviewed value		1
+1675-05-11	176L.10.5	244	244	[244]	probable	0	0	Holland	sure	reviewed value		0
+1675-05-11	176L.10.8	Y	Y	[Y]	probable	0	0	n	sure	reviewed value		1
+1675-05-11	176L.11.3	623	623	[623]	unresolved	0	0	Subsidien	sure	reviewed value		0
+1675-05-11	176L.11.5	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-05-11	176L.13.3	Y	Y	[Y]	probable	0	0	n	sure	reviewed value		1
+1675-05-11	176L.15.4	Y	Y	[Y]	probable	0	0	n	sure	reviewed value		1
+1675-05-11	176L.16.5	629	629	[629]	probable	0	0	[629]	unresolved	rejected proposal		0
+1675-05-11	176L.17.6	QLOOP	QLOOP	[QLOOP]	unresolved	0	0	t	probable	reviewed value		0
+1675-05-11	176L.18.8	200	200	[200]	unresolved	0	0	[200]	unresolved	rejected proposal		0
+1675-05-11	176L.19.2	624	624	[624]	unresolved	0	0	Schiff	probable	reviewed value		0
+1675-05-11	176L.19.5	491	491	[491]	probable	0	0	nicht	sure	reviewed value		0
+1675-05-11	176L.20.2	240	240	[240]	unresolved	0	0	240	probable	reviewed value		0
+1675-05-11	176L.20.5	629	629	[629]	probable	0	0	[629]	unresolved	rejected proposal		0
+1675-05-11	176R.1.8	Y	Y	[Y]	probable	0	0	n	sure	reviewed value		1
+1675-05-11	176R.2.1	439	439	[439]	unresolved	0	0	Krieg	probable	reviewed value		0
+1675-05-11	176R.2.2	624	624	[624]	unresolved	0	0	Schiff	probable	reviewed value		0
+1675-05-11	176R.4.9	Y	Y	[Y]	probable	0	0	n	sure	reviewed value		1
+1675-05-11	176R.8.7	Y	Y	[Y]	probable	0	0	n	sure	reviewed value		1
+1675-05-11	176R.10.3	Y	Y	[Y]	probable	0	0	n	sure	reviewed value		1
+1675-05-11	176R.10.8	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-05-11	176R.13.3	Y	Y	[Y]	probable	0	0	n	sure	reviewed value		1
+1675-05-11	177L.3.6	Y	Y	[Y]	probable	0	0	n	sure	reviewed value		1
+1675-05-22	188L.3.2	188	188	[188]	probable	0	0	Generalstaaten	probable	reviewed value		0
+1675-05-22	188L.6.1	249	249	[249]	probable	0	0	Schweden	sure	reviewed value		0
+1675-05-22	188L.12.5	III?	PI	[III?]	unresolved	0	1	h	sure		D106	1
+1675-05-22	188R.2.7	"498""?"	"498""?"	"[498""?]"	unresolved	0	0	"[498""?]"	unresolved	rejected proposal		0
+1675-05-22	188R.9.1	X?	X?	[X?]	unresolved	0	0	[X?]	unresolved	no new word credit		0
+1675-05-22	188R.9.2	712	712	[712]	probable	0	0	[712]	unresolved	rejected proposal		0
+1675-05-22	188R.20.8	269	269	[269]	probable	0	0	[269]	probable	no new word credit		0
+1675-05-22	189L.1.2	180	180	[180]	unresolved	0	0	[180]	unresolved	no new word credit		0
+1675-05-22	189L.8.2	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-05-22	189L.8.3	491	491	[491]	probable	0	0	nicht	sure	reviewed value		0
+1675-05-22	189L.13.5	656	656	[656]	probable	0	0	Völker	probable	reviewed value		0
+1675-05-22	189L.15.8	657	657	[657]	probable	0	0	und	sure	reviewed value		0
+1675-05-22	189L.17.5	634?	634?	[634?]	unresolved	0	0	te	probable	reviewed value		0
+1675-05-22	189L.22.3	7?	7?	[7?]	unresolved	0	0	[7?]	unresolved	no new word credit		0
+1675-05-25	201L.7.8	600	600	[600]	probable	0	0	ra	sure	reviewed value		1
+1675-05-25	201L.12.10	348	348	[348]	probable	0	0	ge	probable	reviewed value		0
+1675-05-25	201R.3.5	"618"""	"618"""	"[618""]"	probable	0	0	sä	sure	reviewed value		1
+1675-05-25	201R.12.1	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-06-01	210R.2.4	707	707	[707]	probable	0	0	Zoll	sure	reviewed value		0
+1675-06-01	210R.2.6	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-06-01	210R.5.2	73	73	[73]	probable	0	0	Kaiser (Leopold I.)	probable	reviewed value		0
+1675-06-01	210R.7.1	623	623	[623]	unresolved	0	0	Subsidien	sure	reviewed value		0
+1675-06-01	210R.7.3	67	67	[67]	unresolved	0	0	[67]	unresolved	outside supported scope		0
+1675-06-01	210R.10.2	707	707	[707]	probable	0	0	Zoll	sure	reviewed value		0
+1675-06-01	210R.12.1	629	629	[629]	probable	0	0	[629]	unresolved	rejected proposal		0
+1675-06-01	210R.12.2	268	268	[268]	probable	0	0	Hamburg	probable	reviewed value		0
+1675-06-01	210R.15.3	673	673	[673]	unresolved	0	0	wohl	sure	reviewed value		0
+1675-06-01	211L.2.5	601	601	[601]	unresolved	0	0	re	sure	reviewed value		1
+1675-06-01	211L.4.1	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-06-01	211L.5.5	675	675	[675]	probable	0	0	wider	sure	reviewed value		0
+1675-06-01	211L.6.4	376	376	[376]	unresolved	0	0	[376]	unresolved	no new word credit		0
+1675-06-08	225L.2.5	278	278	[278]	probable	0	0	Haag	sure	reviewed value		0
+1675-06-08	225L.3.5	E	E	[E]	probable	0	0	e	sure	reviewed value		1
+1675-06-08	225L.3.6	CARET	CARET	[CARET]	probable	0	0	r	sure	reviewed value		1
+1675-06-08	225L.5.6	Y	Y	[Y]	probable	0	0	n	sure	reviewed value		1
+1675-06-08	225L.7.4	657	657	[657]	probable	0	0	und	sure	reviewed value		0
+1675-06-08	225L.7.7	188	188	[188]	probable	0	0	Generalstaaten	probable	reviewed value		0
+1675-06-08	225L.9.2	325	325	[325]	unresolved	0	0	[325]	unresolved	no new word credit		0
+1675-06-08	225L.9.8	516	516	[516]	unresolved	0	0	pu	probable	local exception		0
+1675-06-08	225L.10.3	E	E	[E]	probable	0	0	e	sure	reviewed value		1
+1675-06-08	225L.13.1	491	491	[491]	probable	0	0	nicht	sure	reviewed value		0
+1675-06-08	225R.1.3	343	343	[343]	probable	0	0	daß	sure	reviewed value		0
+1675-06-08	225R.1.5	343	343	[343]	probable	0	0	das	sure	reviewed value		0
+1675-06-08	225R.1.6	391	391	[391]	unresolved	0	0	[391]	unresolved	no new word credit		0
+1675-06-08	225R.6.7	623	623	[623]	unresolved	0	0	Subsidien	sure	reviewed value		0
+1675-06-08	225R.6.8	657	657	[657]	probable	0	0	und	sure	reviewed value		0
+1675-06-08	225R.7.6	393	393	[393]	unresolved	0	0	Geld	sure	reviewed value		0
+1675-06-08	225R.7.13	67	67	[67]	unresolved	0	0	Flotte	probable	reviewed value		0
+1675-06-08	225R.10.9	244	244	[244]	probable	0	0	Holland	sure	reviewed value		0
+1675-06-08	225R.11.9	Y	Y	[Y]	probable	0	0	n	sure	reviewed value		1
+1675-06-08	225R.16.4	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-06-08	225R.16.5	491	491	[491]	probable	0	0	nicht	sure	reviewed value		0
+1675-06-08	225R.17.5	h	h	[h]	probable	0	0	o	sure	reviewed value		1
+1675-06-08	225R.22.6	237	237	[237]	unresolved	0	0	[237]	unresolved	no new word credit		0
+1675-06-08	226L.8.8	249	249	[249]	probable	0	0	Schweden	sure	reviewed value		0
+1675-06-08	226L.10.5	343	343	[343]	probable	0	0	daß	sure	reviewed value		0
+1675-06-08	226L.10.8	629	629	[629]	probable	0	0	[629]	unresolved	rejected proposal		0
+1675-06-08	226L.11.5	321	321	[321]	probable	0	0	ce	sure	reviewed value		1
+1675-06-08	226L.13.1	31	30	s	sure	1	1	r	sure		D122	1
+1675-06-08	226L.14.1	491	491	[491]	probable	0	0	nicht	sure	reviewed value		0
+1675-06-08	226L.14.5	443	443	[443]	unresolved	0	0	[443]	unresolved	no new word credit		0
+1675-06-08	226L.14.6	440	440	[440]	unresolved	0	0	können (KÖNN-)	probable	reviewed value		0
+1675-06-08	226L.16.7	38	38	[38]	unresolved	0	0	ge	probable	reviewed value		0
+1675-06-08	226L.17.2	Y	Y	[Y]	probable	0	0	n	sure	reviewed value		1
+1675-06-08	226L.17.8	659	659	[659]	unresolved	0	0	[659]	unresolved	no new word credit		0
+1675-06-08	226L.17.9	47	47	[47]	unresolved	0	0	[47]	unresolved	no new word credit		0
+1675-06-08	226L.18.10	50	50	[50]	unresolved	0	0	[50]	unresolved			0
+1675-06-08	226L.18.11	140	140	[140]	unresolved	0	0	[140]	unresolved	outside supported scope		0
+1675-06-08	226R.1.12	Y	Y	[Y]	probable	0	0	n	sure	reviewed value		1
+1675-06-08	226R.5.6	Y	Y	[Y]	probable	0	0	n	sure	reviewed value		1
+1675-06-08	226R.5.9	224	224	[224]	unresolved	0	0	daß	probable	reviewed value		0
+1675-06-08	226R.6.5	L	L	[L]	unresolved	0	0	t	probable	reviewed value		0
+1675-06-08	226R.7.7	295	295	[295]	probable	0	0	die	sure	reviewed value		1
+1675-06-08	226R.9.4	440	440	[440]	unresolved	0	0	können (KÖNN-)	probable	reviewed value		0
+1675-06-08	226R.9.6	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-06-08	226R.13.1	297	297	[297]	probable	0	0	Alliierte(n)	probable	reviewed value		0
+1675-06-08	226R.13.5	140	140	[140]	unresolved	0	0	den	probable	reviewed value		0
+1675-06-08	226R.14.3	657	657	[657]	probable	0	0	und	sure	reviewed value		0
+1675-06-08	226R.16.1	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-06-08	226R.17.4	295	295	[295]	probable	0	0	die	sure	reviewed value		1
+1675-06-08	226R.18.2	Y	Y	[Y]	probable	0	0	n	sure	reviewed value		1
+1675-06-08	227L.1.4	E	E	[E]	probable	0	0	e	sure	reviewed value		1
+1675-06-08	227L.1.5	CARET	CARET	[CARET]	probable	0	0	r	sure	reviewed value		1
+1675-06-08	227L.2.4	321	321	[321]	probable	0	0	ce	sure	reviewed value		1
+1675-06-08	227L.3.3	73	73	[73]	probable	0	0	Kaiser (Leopold I.)	probable	reviewed value		0
+1675-06-08	227L.3.4	657	657	[657]	probable	0	0	und	sure	reviewed value		0
+1675-06-08	227L.3.5	295	295	[295]	probable	0	0	die	sure	reviewed value		1
+1675-06-08	227L.3.6	297	297	[297]	probable	0	0	Alliierte(n)	probable	reviewed value		0
+1675-06-08	227L.5.5	440	440	[440]	unresolved	0	0	können (KÖNN-)	probable	reviewed value		0
+1675-06-08	227L.5.6	343	343	[343]	probable	0	0	daß	sure	reviewed value		0
+1675-06-08	227L.5.8	E	E	[E]	probable	0	0	e	sure	reviewed value		1
+1675-06-08	227L.6.7	491	491	[491]	probable	0	0	nicht	sure	reviewed value		0
+1675-06-08	227L.8.3	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-06-08	227L.11.9	51	31	[51]	unresolved	0	1	s	sure		D123	1
+1675-06-08	227L.12.6	318	318	[318]	unresolved	0	0	der	probable	reviewed value		0
+1675-06-08	227L.13.1	414	414	[414]	unresolved	0	0	zu	sure	reviewed value		1
+1675-06-11	232R.3.2	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-06-11	232R.3.8	Y	Y	[Y]	probable	0	0	n	sure	reviewed value		1
+1675-06-11	233L.1.3	671	671	[671]	probable	0	0	ve	probable	local exception		0
+1675-06-11	233L.2.9	394	384	[394]	unresolved	0	1	ge	sure		D125	1
+1675-06-11	233L.4.5	629	629	[629]	probable	0	0	[629]	unresolved	rejected proposal		0
+1675-06-11	233L.4.8	343	343	[343]	probable	0	0	daß	sure	reviewed value		0
+1675-06-11	233L.8.7	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-06-11	233L.8.8	657	657	[657]	probable	0	0	und	sure	reviewed value		0
+1675-06-11	233L.9.3	"618"""	"618"""	"[618""]"	probable	0	0	sä	sure	reviewed value		1
+1675-06-11	233L.10.2	297	297	[297]	probable	0	0	Alliierte(n)	probable	reviewed value		0
+1675-06-11	233L.10.8	"453"""	"453"""	"[453""]"	unresolved	0	0	"[453""]"	unresolved	rejected proposal		0
+1675-06-11	233L.15.7	672	672	[672]	unresolved	0	0	vi	probable	reviewed value		0
+1675-06-11	233L.20.1	491	491	[491]	probable	0	0	nicht	sure	reviewed value		0
+1675-06-11	233L.20.8	493	493	[493]	probable	0	0	noch	sure	reviewed value		0
+1675-06-11	233L.21.8	495	495	[495]	unresolved	0	0	[495]	unresolved	rejected proposal		0
+1675-06-11	233L.22.1	450	450	[450]	unresolved	0	0	[450]	unresolved	rejected proposal		0
+1675-06-11	233L.24.6	Y	Y	[Y]	probable	0	0	[Y]	unresolved	corrupt occurrence		0
+1675-06-11	233L.25.8	109	109	[109]	probable	0	0	Gottorf	probable	reviewed value		0
+1675-06-11	233L.25.9	657	657	[657]	probable	0	0	und	sure	reviewed value		0
+1675-06-11	233L.26.3	629	629	[629]	probable	0	0	[629]	unresolved	rejected proposal		0
+1675-06-11	233L.26.4	268	268	[268]	probable	0	0	Hamburg	probable	reviewed value		0
+1675-06-11	233L.27.7	h	h	[h]	probable	0	0	o	sure	reviewed value		1
+1675-06-11	233L.27.8	Y	Y	[Y]	probable	0	0	n	sure	reviewed value		1
+1675-06-11	233R.1.3	249	249	[249]	probable	0	0	Schweden	sure	reviewed value		0
+1675-06-11	233R.1.9	491	491	[491]	probable	0	0	nicht	sure	reviewed value		0
+1675-06-11	233R.8.6	104	104	[104]	probable	0	0	Johann Friedrich von Hannover	probable	reviewed value		0
+1675-06-11	233R.9.1	491	491	[491]	probable	0	0	nicht	sure	reviewed value		0
+1675-06-11	233R.10.2	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-06-11	233R.10.3	491	491	[491]	probable	0	0	nicht	sure	reviewed value		0
+1675-06-11	233R.10.4	629	629	[629]	probable	0	0	[629]	unresolved	rejected proposal		0
+1675-06-11	233R.10.7	440	440	[440]	unresolved	0	0	können (KÖNN-)	probable	reviewed value		0
+1675-06-11	233R.15.4	656	656	[656]	probable	0	0	Völker	probable	reviewed value		0
+1675-06-11	233R.17.5	249	249	[249]	probable	0	0	Schweden	sure	reviewed value		0
+1675-06-11	233R.17.6	440	440	[440]	unresolved	0	0	können (KÖNN-)	probable	reviewed value		0
+1675-06-11	234L.1.1	600	600	[600]	probable	0	0	ra	sure	reviewed value		1
+1675-06-11	234L.2.9	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-06-11	234L.5.1	249	249	[249]	probable	0	0	Schweden	sure	reviewed value		0
+1675-06-11	234L.8.6	242	242	[242]	probable	0	0	Frankreich	sure	reviewed value		0
+1675-06-11	234L.10.4	483	483	[483]	unresolved	0	0	[483]	unresolved	rejected proposal		0
+1675-06-11	234L.10.8	371	371	[371]	unresolved	0	0	Friede	probable	reviewed value		0
+1675-06-11	234L.11.6	Y	Y	[Y]	probable	0	0	[Y]	unresolved	corrupt occurrence		0
+1675-06-11	234L.12.7	707	707	[707]	probable	0	0	Zoll	sure	reviewed value		0
+1675-06-11	234L.14.8	278	278	[278]	probable	0	0	Haag	sure	reviewed value		0
+1675-06-11	234L.16.2	73	73	[73]	probable	0	0	Kaiser (Leopold I.)	probable	reviewed value		0
+1675-06-11	234L.23.6	629	629	[629]	probable	0	0	[629]	unresolved	rejected proposal		0
+1675-06-11	234R.5.2	473	473	[473]	unresolved	0	0	[473]	unresolved			0
+1675-06-11	234R.5.6	63	63	[63]	unresolved	0	0	[63]	unresolved	rejected proposal		0
+1675-06-11	234R.7.7	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-06-11	234R.18.1	600	600	[600]	probable	0	0	ra	sure	reviewed value		1
+1675-06-11	234R.19.1	Y	Y	[Y]	probable	0	0	e	probable	local exception		0
+1675-06-11	234R.19.3	313	313	[313]	unresolved	0	0	[313]	unresolved	rejected proposal		0
+1675-06-21	243R.1.2	445	445	[445]	unresolved	0	0	[445]	unresolved			0
+1675-06-21	243R.1.3	84	84	[84]	unresolved	0	0	[84]	unresolved			0
+1675-06-21	243R.2.1	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-06-21	243R.7.7	656	656	[656]	probable	0	0	Völker	probable	reviewed value		0
+1675-06-21	243R.8.3	204	204	[204]	unresolved	0	0	[204]	unresolved	no new word credit		0
+1675-06-21	243R.11.3	105	105	[105]	unresolved	0	0	[105]	unresolved	no new word credit		0
+1675-06-21	243R.11.5	675	675	[675]	probable	0	0	wider	sure	reviewed value		0
+1675-06-21	243R.11.6	249	249	[249]	probable	0	0	Schweden	sure	reviewed value		0
+1675-06-21	244L.2.4	491	491	[491]	probable	0	0	nicht	sure	reviewed value		0
+1675-06-21	244L.2.6	498	498	[498]	unresolved	0	0	[498]	unresolved	rejected proposal		0
+1675-06-21	244L.3.2	343	343	[343]	probable	0	0	daß	sure	reviewed value		0
+1675-06-21	244L.3.10	657	657	[657]	probable	0	0	und	sure	reviewed value		0
+1675-06-21	244L.4.8	297	297	[297]	probable	0	0	Alliierte(n)	probable	reviewed value		0
+1675-06-21	244L.6.2	B	L	t	probable	1	0	t	probable	reviewed value	D142	0
+1675-06-21	244L.6.8	657	657	[657]	probable	0	0	und	sure	reviewed value		0
+1675-06-21	244L.7.2	B	L	t	probable	1	0	t	probable	reviewed value	D144	0
+1675-06-21	244L.9.1	671	671	[671]	probable	0	0	werden	probable	reviewed value		0
+1675-06-21	244L.9.5	343	343	[343]	probable	0	0	daß	sure	reviewed value		0
+1675-06-21	244L.10.2	638	638	[638]	probable	0	0	Truppen	probable	reviewed value		0
+1675-06-21	244L.10.7	B	L	t	probable	1	0	t	probable	reviewed value	D146	0
+1675-06-21	244L.12.8	491	491	[491]	probable	0	0	nicht	sure	reviewed value		0
+1675-06-21	244L.16.7	656	656	[656]	probable	0	0	Völker	probable	reviewed value		0
+1675-06-21	244L.19.6	657	657	[657]	probable	0	0	und	sure	reviewed value		0
+1675-06-21	244L.20.4	675	675	[675]	probable	0	0	wider	sure	reviewed value		0
+1675-06-21	244L.20.5	249	249	[249]	probable	0	0	Schweden	sure	reviewed value		0
+1675-06-21	244L.21.5	671	671	[671]	probable	0	0	werden	probable	reviewed value		0
+1675-06-21	244L.22.3	439	439	[439]	unresolved	0	0	Krieg	probable	reviewed value		0
+1675-06-21	244R.1.6	638	638	[638]	probable	0	0	Truppen	probable	reviewed value		0
+1675-06-21	244R.2.8	251	251	[251]	unresolved	0	0	[251]	unresolved	no new word credit		0
+1675-06-21	244R.3.2	491	491	[491]	probable	0	0	nicht	sure	reviewed value		0
+1675-06-21	244R.4.5	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-06-21	244R.4.8	656	656	[656]	probable	0	0	Völker	probable	reviewed value		0
+1675-06-21	244R.5.7	657	657	[657]	probable	0	0	und	sure	reviewed value		0
+1675-06-21	244R.8.5	109	109	[109]	probable	0	0	Gottorf	probable	reviewed value		0
+1675-06-21	244R.8.6	657	657	[657]	probable	0	0	und	sure	reviewed value		0
+1675-06-21	244R.9.1	629	629	[629]	probable	0	0	[629]	unresolved	rejected proposal		0
+1675-06-21	244R.9.2	268	268	[268]	probable	0	0	Hamburg	probable	reviewed value		0
+1675-06-21	244R.10.4	249	249	[249]	probable	0	0	Schweden	sure	reviewed value		0
+1675-06-21	244R.19.4	104	104	[104]	probable	0	0	Johann Friedrich von Hannover	probable	reviewed value		0
+1675-06-21	244R.21.7	388?	388	[388?]	unresolved	0	0	[388]	unresolved	rejected proposal	D148	0
+1675-06-21	244R.22.1	"437""?"	"437""?"	"[437""?]"	unresolved	0	0	kö	probable	reviewed value		0
+1675-06-21	244R.24.9	109	109	[109]	probable	0	0	Gottorf	probable	reviewed value		0
+1675-06-21	244R.25.6	h	h	[h]	probable	0	0	o	sure	reviewed value		1
+1675-06-21	245L.4.6	318	318	[318]	unresolved	0	0	der	probable	reviewed value		0
+1675-06-21	245L.7.8	B	L	t	probable	1	0	t	probable	reviewed value	D150	0
+1675-06-21	245L.9.4	343	343	[343]	probable	0	0	daß	sure	reviewed value		0
+1675-06-21	245L.10.3	491	491	[491]	probable	0	0	nicht	sure	reviewed value		0
+1675-06-21	245L.13.2	E	E	[E]	probable	0	0	e	sure	reviewed value		1
+1675-06-21	245L.24.2	493	493	[493]	probable	0	0	noch	sure	reviewed value		0
+1675-06-21	245L.24.5	188	188	[188]	probable	0	0	Generalstaaten	probable	reviewed value		0
+1675-06-21	245R.1.1	613?	613?	[613?]	unresolved	0	0	[613?]	unresolved	rejected proposal		0
+1675-06-21	245R.2.2	623	623	[623]	unresolved	0	0	Subsidien	sure	reviewed value		0
+1675-06-21	245R.2.5	B	L	t	probable	1	0	t	probable	reviewed value	D152	0
+1675-06-21	245R.3.1	393	393	[393]	unresolved	0	0	Geld	sure	reviewed value		0
+1675-06-21	245R.4.1	67	67	[67]	unresolved	0	0	Flotte	probable	reviewed value		0
+1675-06-21	245R.11.1	624	624	[624]	unresolved	0	0	Schiff	probable	reviewed value		0
+1675-06-21	245R.11.8	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-06-21	245R.12.3	493	493	[493]	probable	0	0	noch	sure	reviewed value		0
+1675-06-21	245R.12.4	491	491	[491]	probable	0	0	nicht	sure	reviewed value		0
+1675-06-21	245R.14.1	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-06-21	245R.14.3	101	101	[101]	unresolved	0	0	[101]	unresolved	rejected proposal		0
+1675-06-21	245R.16.7	73	73	[73]	probable	0	0	Kaiser (Leopold I.)	probable	reviewed value		0
+1675-06-21	245R.18.6	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-06-21	246L.1.7	343	343	[343]	probable	0	0	daß	sure	reviewed value		0
+1675-06-24	254L.4.4	X	X	[X]	unresolved	0	0	[X]	unresolved	no new word credit		0
+1675-06-24	254L.4.7	254	254	[254]	unresolved	0	0	[254]	unresolved	no new word credit		0
+1675-06-24	254L.5.2	239	239	[239]	unresolved	0	0	[239]	unresolved			0
+1675-06-24	254L.5.3	657	657	[657]	probable	0	0	und	sure	reviewed value		0
+1675-06-24	254L.5.4	240	240	[240]	unresolved	0	0	[240]	unresolved	outside supported scope		0
+1675-06-24	254L.5.8	0	0	[0]	unresolved	0	0	[0]	unresolved			0
+1675-06-24	254L.5.9	DASH	DASH	[DASH]	unresolved	0	0	[DASH]	unresolved			0
+1675-06-24	254R.1.1	628	628	[628]	unresolved	0	0	[628]	unresolved	rejected proposal		0
+1675-06-24	254R.1.7	CARET	CARET	[CARET]	probable	0	0	r	sure	reviewed value		1
+1675-06-24	254R.2.4	656	656	[656]	probable	0	0	Völker	probable	reviewed value		0
+1675-06-24	254R.4.6	CARET	CARET	[CARET]	probable	0	0	r	sure	reviewed value		1
+1675-06-24	254R.6.9	818	818	[818]	unresolved	0	0	[818]	unresolved			0
+1675-06-24	254R.7.1	73	73	[73]	probable	0	0	Kaiser (Leopold I.)	probable	reviewed value		0
+1675-06-24	254R.8.8	652	652	[652]	probable	0	0	vo	probable	reviewed value		0
+1675-06-24	254R.10.1	657	657	[657]	probable	0	0	und	sure	reviewed value		0
+1675-06-24	254R.12.7	629	629	[629]	probable	0	0	[629]	unresolved	rejected proposal		0
+1675-06-24	254R.13.6	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-06-24	254R.13.7	673	673	[673]	unresolved	0	0	wohl	sure	reviewed value		0
+1675-06-24	254R.15.3	343	343	[343]	probable	0	0	daß	sure	reviewed value		0
+1675-06-24	254R.16.2	627	627	[627]	unresolved	0	0	[627]	unresolved			0
+1675-06-24	254R.16.7	491	491	[491]	probable	0	0	nicht	sure	reviewed value		0
+1675-06-24	254R.16.9	422	422	[422]	unresolved	0	0	[422]	unresolved			0
+1675-06-24	254R.18.1	40	40	[40]	probable	0	0	Ihre Königliche Majestät	probable	reviewed value		0
+1675-06-24	254R.18.2	E	E	[E]	probable	0	0	e	sure	reviewed value		1
+1675-06-24	254R.18.9	CARET	CARET	[CARET]	probable	0	0	r	sure	reviewed value		1
+1675-06-24	254R.19.5	343	343	[343]	probable	0	0	daß	sure	reviewed value		0
+1675-06-24	254R.21.1	682	682	[682]	unresolved	0	0	[682]	unresolved	rejected proposal		0
+1675-06-24	254R.21.4	h	h	[h]	probable	0	0	o	sure	reviewed value		1
+1675-06-24	254R.23.7	321	321	[321]	probable	0	0	ce	sure	reviewed value		1
+1675-06-24	254R.24.1	h	h	[h]	probable	0	0	o	sure	reviewed value		1
+1675-06-24	254R.26.3	L	L	[L]	unresolved	0	0	t	probable	reviewed value		0
+1675-06-24	254R.26.9	73	73	[73]	probable	0	0	Kaiser (Leopold I.)	probable	reviewed value		0
+1675-06-24	255L.1.6	671	671	[671]	probable	0	0	werden	probable	reviewed value		0
+1675-06-24	255L.2.4	652	652	[652]	probable	0	0	vo	probable	reviewed value		0
+1675-06-24	255L.3.8	530	530	[530]	probable	0	0	que	sure	reviewed value		1

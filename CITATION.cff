@@ -2,8 +2,7 @@ cff-version: 1.2.0
 message: "Please cite this dataset and identify the dispatch date, S-1418 folio and token address when quoting a reading."
 type: dataset
 title: "Conrad Biermann to Andreas Pauli von Liliencron, 1675: A cipher edition"
-version: "1.0.0"
-doi: "10.5281/zenodo.24904665"
+version: "1.1.0"
 repository-code: "https://github.com/CraigVG/liliencron-1675-cipher"
 authors:
   - family-names: Vander Galien

@@ -25,9 +25,12 @@ def read_corpus(language, digest):
 
 
 def run():
+    witnesses = {}
     for line in (ED / "evidence/test.sha256").read_text().splitlines():
         digest, name = line.split()
-        if hashlib.sha256((ED / name).read_bytes()).hexdigest() != digest:
+        path = ED / name
+        witnesses[path.parent.name] = path
+        if hashlib.sha256(path.read_bytes()).hexdigest() != digest:
             raise ValueError(f"Frozen witness changed: {name}")
     de = read_corpus(
         "de", "74fc4a9a1b960e4e98032d2bfcaad371643b6f6473d2272d1ec019f09ade0168"
@@ -47,7 +50,7 @@ def run():
         for doc in files:
             previous = None
             for side, _, __, t, kind, value in alignment(
-                ED / "documents" / doc / "witness.txt"
+                witnesses[doc], reviewed=False
             ):
                 if t not in vocab:
                     previous = None

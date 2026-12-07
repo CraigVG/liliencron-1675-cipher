@@ -9,7 +9,7 @@ import subprocess
 import sys
 from collections import Counter
 
-from decode import ED, alignment, key
+from decode import ED, STRICT, alignment, key, key_decisions, review_rows, reviewed_slots
 from score import run
 
 
@@ -73,6 +73,29 @@ def check_review():
     )
 
 
+def check_round_five():
+    rows = reviewed_slots()
+    edits = {(r["dispatch"], r["address"]): (r["before"], r["after"], r["review_id"])
+             for r in review_rows("witness_changes.tsv")}
+    changes = {addr: (r["before"], r["after"], r["review_id"])
+               for addr, r in rows.items() if r["before"] != r["after"]}
+    assert changes == edits and len(edits) == 18
+    aligned = {}
+    for path in sorted((ED / "documents").glob("*/witness.txt")):
+        for side, line, pos, token, kind, value in alignment(path):
+            addr = (path.parent.name, f"{side}.{line}.{pos}")
+            if addr in rows:
+                r = rows[addr]
+                assert token == r["after"] and (kind in STRICT) == (r["strict"] == "1"), addr
+                aligned[addr] = r
+    assert aligned.keys() == rows.keys()
+    for code, decision in key_decisions().items():
+        applied = {r["address"] for r in rows.values() if r["after"] == code
+                   and r["application"] in {"reviewed value", "local exception"}}
+        assert applied == set(decision["applied_addresses"].split()), code
+    print(f"Round 5: {len(edits)} witness edits and {len(rows)} addressed readings verified.")
+
+
 def main():
     if not __debug__:
         raise SystemExit("Run without -O so that alignment checks are enabled.")
@@ -93,12 +116,15 @@ def main():
         f"Post-freeze support: {sum(counts)} occurrences across {sum(n > 0 for n in counts)} revised signs."
     )
     check_review()
+    check_round_five()
     scores = run()
     compare_scores(scores, json.loads((ED / "evidence/scores.json").read_text()))
     pooled = scores["pooled"]
     print(
         f"Frozen tests: {pooled['scored_tokens']} pooled signs, {pooled['trigrams']} trigrams; all twelve control results reproduced."
     )
+
+    print("PASS: alignments, reviewed readings, coverage and frozen controls reproduced.")
 
 
 if __name__ == "__main__":

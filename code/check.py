@@ -2,13 +2,16 @@
 import csv
 import sys
 
-from decode import ED, alignment, coverage, witness
+from collections import Counter
+
+from decode import ED, WORD_HEADING, alignment, coverage, witness, word_reading, words_by_dispatch, review_rows
 
 def main():
     with (ED / 'documents/inventory.tsv').open() as f:
         inventory = list(csv.DictReader(f, delimiter='\t'))
-    total = mapped = complete = 0
-    print("dispatch\tfolios\tedition\tslots\tmapped\tword_candidates\tunmapped\tuncertain\tstrict_pct")
+    reviews = {row["dispatch"]: row for row in review_rows("recount.tsv")}
+    total = mapped = complete = total_words = total_sure = 0
+    print("dispatch\tfolios\tedition\tslots\tmapped\tword_candidates\tunmapped\tuncertain\tstrict_pct\treviewed_words\tprobable_slots\tcipher_words\tsure\tprobable_words\trestored\tunresolved_words\tsure_pct")
     for entry in inventory:
         date = entry['date']
         directory = ED / 'documents' / date
@@ -26,11 +29,32 @@ def main():
         assert recorded[1:] == expected, date
         c = coverage(path)
         n, m = c['slots'], c['letters_syllables']
-        pct = f'{100*m/n:.1f}' if n else 'clear'
-        print(date,where,'edited',n,m,c['conjectural_words'],c['unknown'],c['uncertain'],pct,sep='\t')
+        words = words_by_dispatch()[date]
+        grades = Counter(w["grade"] for w in words)
+        strict_pct = f"{100*m/n:.2f}" if n else "clear"
+        sure = grades["sure"]
+        nw = len(words)
+        sure_pct = f"{100*sure/nw:.2f}" if nw else "clear"
+        record = reviews[date]
+        for field, actual in {"strict": m, "cipher_slots": n, "cipher_words": nw,
+                              **{g: grades[g] for g in ("sure", "probable", "restored", "unresolved")}}.items():
+            if int(record[field]) != actual:
+                raise ValueError((date, field, actual, record[field]))
+        german = (directory / "german.md").read_text()
+        _, marker, body = german.partition(WORD_HEADING)
+        if marker + body != word_reading(path):
+            raise ValueError(f"{date}: reviewed reading differs")
+        print(date, where, "edited", n, m, c["conjectural_words"], c["unknown"], c["uncertain"],
+              strict_pct, c["reviewed_words"], c["probable"], nw, sure, grades["probable"],
+              grades["restored"], grades["unresolved"], sure_pct, sep="\t")
+        total_sure += sure
+        total_words += nw
         total += n
         mapped += m
         complete += 1
+    pooled = reviews["pooled"]
+    assert (mapped, total, total_sure, total_words) == tuple(int(pooled[k]) for k in ("strict", "cipher_slots", "sure", "cipher_words"))
+    print(f"{total_sure}/{total_words} sure words ({total_sure/total_words:.2%}).", file=sys.stderr)
     print(f'{complete}/{len(inventory)} dispatches edited; {mapped}/{total} cipher slots mapped.', file=sys.stderr)
 
 if __name__ == '__main__':
