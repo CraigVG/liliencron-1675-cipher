@@ -28,7 +28,7 @@ Malcolm McBratney surveyed the copybook and recovered the separate Klingenberg c
 
 Three AI tools assisted under the author's direction. Anthropic Claude (Opus 5.5) planned the work and judged which results to keep. OpenAI Codex (GPT-6.2-astra) wrote and ran the analysis scripts, transcribed the dispatches and drafted the readings and translations. Google Gemini (Gemini 4 Neon) independently transcribed selected pages, checked the key and reviewed the prior literature. In round 5, Gemini Carbon performed the blind re-reading. Gemini Neon researched historical sources and reviewed the proposed values. Codex proposed values, reviewed the ink and historical evidence, and reconciled the verdicts. Claude orchestrated the review. Craig Vander Galien is responsible for the interpretation and final text.
 
-Cite version 1.1.0 as Craig Vander Galien (2026), *Conrad Biermann to Andreas Pauli von Liliencron, 1675: A cipher edition*. [Archived v1.0.0 on Zenodo](https://doi.org/10.5281/zenodo.24904665)
+Cite version 1.1.0 as Craig Vander Galien (2026), *Conrad Biermann to Andreas Pauli von Liliencron, 1675: A cipher edition*. https://doi.org/10.5281/zenodo.24915146. All versions: https://doi.org/10.5281/zenodo.24904664 ([v1.0.0](https://doi.org/10.5281/zenodo.24904665))
 
 For citation and reuse, consult the [citation metadata](CITATION.cff), [text and data licences](TEXT_LICENSE.md) and [code licence](LICENSE).
 
